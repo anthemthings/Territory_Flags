@@ -1,0 +1,97 @@
+LICENSE
+Flag of Río Negro Province (16:9 derivative)
+Copyright in original modifications (c) 2026 anthemthings
+
+
+CREATIVE COMMONS LICENCE
+------------------------
+The original flag is licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+
+My modifications to the original file are also made available under CC BY 4.0.
+
+You may share and adapt this derivative, including for commercial purposes, provided that you:
+- give appropriate credit;
+- provide a link to the CC BY 4.0 licence; and
+- indicate whether changes were made.
+
+Licence:
+https://creativecommons.org/licenses/by/4.0/
+
+
+WORK
+----
+File:        Flag of Río Negro Province (1920x1080).png
+Description: Flag of Río Negro Province, Argentina, reformatted to a 16:9
+             aspect ratio (1920x1080) for use in digital media and videos.
+Modification: Resized and reformatted from the original Wikimedia Commons
+              SVG using Paint.NET Software.
+
+
+ORIGINAL WORK
+-------------
+Title:       Bandera de la Provincia del Río Negro.svg
+Description: Official flag of Río Negro Province, Argentina.
+Original designer: Daniel Cuomo
+Vector graphics contributor: Hellerick
+Date of adoption: 1989
+Legal basis: Provincial Law No. 1817/89
+
+Wikimedia Commons source:
+https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_del_Río Negro.svg
+
+Official historical reference:
+Government of Río Negro – Provincial Symbols:
+https://www.argentina.gob.ar/node/206235
+
+The official provincial government identifies Daniel Cuomo
+as the designer of the Río Negro provincial flag.
+
+Original licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+
+IMPORTANT NOTICES
+-----------------
+1. The original designer and contributors are not affiliated with or
+   endorsing this 16:9 derivative work or its use. Attribution must not
+   imply their endorsement.
+
+2. The original flag's authorship and licensing information remain
+   applicable to the original artwork.
+
+3. This is a modified presentation of an official provincial symbol.
+   The 16:9 (1920x1080) format is an independently reformatted derivative
+   created by anthemthings. It is not an officially adopted flag format
+   of Río Negro Province, Argentina.
+
+4. This modification does not represent an official change to the
+   provincial flag or its legally established proportions. Any legal
+   restrictions on the use of official provincial symbols are separate
+   from copyright licensing and are not overridden by this licence.
+
+
+IF YOU USE THIS FILE
+--------------------
+You must:
+- Credit Daniel Cuomo as the original flag designer.
+- Credit Hellerick as the vector graphics contributor.
+- Credit anthemthings for the 16:9 modification.
+- Link to the original Wikimedia Commons file.
+- Link to the CC BY 4.0 licence.
+- State that the original file was reformatted to 16:9 (1920x1080).
+
+Suggested attribution:
+
+"Flag of Río Negro Province, originally designed by Daniel Cuomo
+and adopted in 1989. Vector graphics contribution by Hellerick,
+via Wikimedia Commons. 16:9 modification by anthemthings (2026).
+Original work and modifications licensed under CC BY 4.0."
+
+Original source:
+https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_del_Río Negro.svg
+
+Official reference:
+https://www.argentina.gob.ar/node/206235
+
+Licence:
+https://creativecommons.org/licenses/by/4.0/
