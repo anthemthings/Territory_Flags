@@ -24,7 +24,7 @@ File:        Flag of Neuquen Province (1920x1080).png
 Description: Flag of Neuquén Province, Argentina, reformatted to a 16:9
              aspect ratio (1920x1080) for use in digital media and videos.
 Modification: Resized and reformatted from the original Wikimedia Commons
-              SVG using [name of software].
+              SVG using Paint.NET Software.
 
 
 ORIGINAL WORK
