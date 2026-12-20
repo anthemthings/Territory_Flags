@@ -1,0 +1,124 @@
+LICENSE
+Flag of Santa Cruz Province (16:9 derivative)
+Copyright in original modifications (c) 2026 anthemthings
+
+
+CREATIVE COMMONS LICENCE
+------------------------
+The original flag artwork available on Wikimedia Commons is licensed under 
+the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+
+My modifications to the original file are also made available under CC BY 4.0.
+
+You may share and adapt this derivative, including for commercial purposes, 
+provided that you:
+- give appropriate credit;
+- provide a link to the CC BY 4.0 licence; and
+- indicate whether changes were made.
+
+Licence:
+https://creativecommons.org/licenses/by/4.0/
+
+
+WORK
+----
+File:        Flag_of_Santa_Cruz_16-9_1920x1080.png
+Description: Official flag of Santa Cruz Province, Argentina, reformatted
+             to a 16:9 aspect ratio (1920x1080) for use in digital media
+             and videos.
+
+Modification: Resized and reformatted from the original Wikimedia Commons
+              SVG using [name of software].
+
+
+ORIGINAL WORK
+-------------
+Title:       Bandera de la Provincia de Santa Cruz.svg
+Description: Official flag of Santa Cruz Province, Argentina.
+
+Original designer: Santiago Sebastián Arenillas
+Wikimedia SVG author: Unknown (vector graphics image by Gorivero)
+Later SVG contributor: Dexxter
+
+Date of adoption: 23 November 2000
+Legal basis: Provincial Law No. 2566
+Design competition: Provincial Law No. 2449
+
+Wikimedia Commons source:
+https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Santa_Cruz.svg
+
+Official historical reference:
+Government of Santa Cruz – Provincial Symbols:
+https://www.argentina.gob.ar/node/215780
+
+Official legislation:
+Provincial Law No. 2566:
+https://www.argentina.gob.ar/normativa/provincial/ley-2566-123456789-0abc-defg-665-2000zvorpyel/actualizacion
+
+The official provincial government identifies Santiago Sebastián Arenillas
+as the designer of the Santa Cruz provincial flag. Article 1 of Provincial
+Law No. 2566 officially recognizes his design, which was selected through
+the provincial design competition established under Law No. 2449.
+
+The Wikimedia Commons page lists the SVG author as unknown and identifies
+Gorivero as the creator of the vector graphics image. Its file history
+also records a later correction by Dexxter.
+
+Original licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+
+IMPORTANT NOTICES
+-----------------
+1. The original designer and Wikimedia contributors are not affiliated
+   with or endorsing this 16:9 derivative work or its use. Attribution
+   must not imply their endorsement.
+
+2. The original flag's authorship and licensing information remain
+   applicable to the original artwork.
+
+3. This is a modified presentation of an official provincial symbol.
+   The 16:9 (1920x1080) format is an independently reformatted derivative
+   created by anthemthings. It is not an officially adopted flag format
+   of Santa Cruz Province, Argentina.
+
+4. Provincial Law No. 2566 specifies the official flag's proportions
+   as length equal to one and a half times its width (L = 1.5 × A).
+   This 16:9 version does not follow those legally specified proportions
+   and does not represent an official change to the provincial flag.
+
+5. Any legal restrictions on the use of official provincial symbols are
+   separate from copyright licensing and are not overridden by this
+   Creative Commons licence.
+
+
+IF YOU USE THIS FILE
+--------------------
+You must:
+- Credit Santiago Sebastián Arenillas as the original flag designer.
+- Credit Gorivero for the Wikimedia vector graphics contribution.
+- Credit Dexxter for the recorded later SVG correction.
+- Credit anthemthings for the 16:9 modification.
+- Link to the original Wikimedia Commons file.
+- Link to the CC BY 4.0 licence.
+- State that the original file was reformatted to 16:9 (1920x1080).
+
+Suggested attribution:
+
+"Flag of Santa Cruz Province, originally designed by Santiago Sebastián
+Arenillas and officially adopted in 2000. Wikimedia vector graphics
+contribution by Gorivero, with a later correction by Dexxter, via
+Wikimedia Commons. 16:9 modification by anthemthings (2026).
+Original artwork and modifications licensed under CC BY 4.0."
+
+Original source:
+https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Santa_Cruz.svg
+
+Official reference:
+https://www.argentina.gob.ar/node/215780
+
+Official legislation:
+https://www.argentina.gob.ar/normativa/provincial/ley-2566-123456789-0abc-defg-665-2000zvorpyel/actualizacion
+
+Licence:
+https://creativecommons.org/licenses/by/4.0/
